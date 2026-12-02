@@ -222,6 +222,8 @@ on boot
     setprop vendor.usb.dpl.inst.name "dpl"
 
     # Add for DT2W
+    chown system system /proc/sys/dev/xiaomi_msm8953_touchscreen/enable_dt2w
+    chmod 0660 /proc/sys/dev/xiaomi_msm8953_touchscreen/enable_dt2w
     chown system system /sys/touchpanel/double_tap
     chown system system /proc/touchpanel/wakeup_gesture
     chmod 0660 /proc/touchpanel/wakeup_gesture
