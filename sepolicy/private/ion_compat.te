@@ -1,0 +1,24 @@
+# Restore platform/coredomain ION device access removed from AOSP 17 sepolicy (matches API 202604)
+allow adbd ion_device:chr_file rw_file_perms;
+allow { appdomain -isolated_app_all } ion_device:chr_file r_file_perms;
+allow bootanim ion_device:chr_file rw_file_perms;
+allow cameraserver ion_device:chr_file rw_file_perms;
+allow dumpstate ion_device:chr_file r_file_perms;
+allow fingerprintd ion_device:chr_file r_file_perms;
+allow gatekeeperd ion_device:chr_file r_file_perms;
+allow gpuservice ion_device:chr_file r_file_perms;
+allow mediaserver ion_device:chr_file r_file_perms;
+allow shell ion_device:chr_file rw_file_perms;
+allow surfaceflinger ion_device:chr_file r_file_perms;
+allow system_server ion_device:chr_file r_file_perms;
+allow zygote ion_device:chr_file r_file_perms;
+allow hal_audio_client ion_device:chr_file r_file_perms;
+allow hal_camera_client ion_device:chr_file rw_file_perms;
+allow hal_cas_client ion_device:chr_file rw_file_perms;
+allow hal_codec2_client ion_device:chr_file r_file_perms;
+allow { hal_drm_client -hal_widevine_system } ion_device:chr_file rw_file_perms;
+allow hal_fingerprint_client ion_device:chr_file r_file_perms;
+allow hal_gatekeeper_client ion_device:chr_file r_file_perms;
+allow hal_graphics_allocator_client ion_device:chr_file r_file_perms;
+allow hal_graphics_composer_client ion_device:chr_file r_file_perms;
+allow hal_keymaster_client ion_device:chr_file r_file_perms;

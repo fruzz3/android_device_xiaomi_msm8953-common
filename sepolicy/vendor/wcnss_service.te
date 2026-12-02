@@ -1,0 +1,4 @@
+# Linux 4.19 wcnss_service property and legacy fallback audit suppression
+set_prop(wcnss_service, vendor_wifi_version)
+dontaudit wcnss_service serialno_prop:file r_file_perms;
+dontaudit wcnss_service wifi_data_file:dir search;

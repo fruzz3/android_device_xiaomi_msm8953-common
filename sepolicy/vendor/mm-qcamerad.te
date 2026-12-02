@@ -8,3 +8,8 @@ allow mm-qcamerad sysfs_graphics:file r_file_perms;
 allow mm-qcamerad camera_data_file:file create_file_perms;
 allow mm-qcamerad camera_data_file:dir w_dir_perms;
 allow mm-qcamerad fwk_sensor_hwservice:hwservice_manager find;
+
+# Linux 4.19 QRTR IPC socket for camera stats daemon
+allow mm-qcamerad self:qipcrtr_socket create_socket_perms;
+allowxperm mm-qcamerad self:qipcrtr_socket ioctl { 0xc300-0xc305 };
+get_prop(mm-qcamerad, camera_prop)

@@ -62,3 +62,6 @@
 
 # Time
 /vendor/bin/timekeep                                                          u:object_r:timekeep_exec:s0
+
+# ION
+/dev/ion                                        u:object_r:ion_device:s0
